@@ -1,3 +1,5 @@
+> **Fork note:** This is a fork of [ossu/computer-science](https://github.com/ossu/computer-science), kept by Victor (victor-7-ops) for personal reference while following the OSSU self-taught computer science curriculum.
+
 ![Open Source Society University (OSSU)](http://i.imgur.com/kYYCXtC.png)
 
 <h3 align="center">Open Source Society University</h3>
